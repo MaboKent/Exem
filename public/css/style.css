@@ -1,0 +1,131 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.hero {
+    padding: 40px;
+    text-align: center;
+    background: #f2f2f2;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+}
+
+.about {
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin-bottom: 10px;
+    }
+}
+
+/* Карточки автомобилей */
+.cars {
+    padding: 20px;
+}
+
+.car {
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+.car img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.car h3 {
+    margin: 10px 0 5px;
+}
+
+.car p {
+    margin: 5px 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Авторизация */
+.auth {
+    max-width: 300px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.auth h2 {
+    text-align: center;
+}
+
+.auth input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.auth button {
+    width: 100%;
+    padding: 8px;
+    background: #333;
+    color: white;
+    border: none;
+}
+
+.auth p {
+    text-align: center;
+    margin-top: 10px;
+}

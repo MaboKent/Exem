@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="Регистрация">
+    <meta name="description" content="Регистрация пользователя">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Регистрация | Искитим-Прокат</title>
     <link rel="stylesheet" href="css/style.css">
@@ -20,17 +20,16 @@
 <main class="auth">
     <h2>Регистрация</h2>
 
-    <input type="email" id="email" placeholder="Email">
-    <input type="password" id="password" placeholder="Пароль">
-
-    <button id="registerBtn">Зарегистрироваться</button>
+    <form id="authForm">
+        <input type="text" id="name" placeholder="Имя" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Пароль" required>
+        <button type="submit">Зарегистрироваться</button>
+    </form>
 
     <p id="message"></p>
 
-    <p>
-        Уже есть аккаунт?
-        <a href="auth.html">Войти</a>
-    </p>
+    <p>Уже есть аккаунт? <a href="auth.html">Войти</a></p>
 </main>
 
 <footer>

@@ -11,7 +11,7 @@
 
 <header>
     <h1>Искитим-Прокат</h1>
-        <nav>
+    <nav>
         <a href="index.html">Главная</a>
         <a href="cars.html">Автомобили</a>
     </nav>
@@ -20,17 +20,15 @@
 <main class="auth">
     <h2>Вход</h2>
 
-    <input type="email" id="email" placeholder="Email">
-    <input type="password" id="password" placeholder="Пароль">
-
-    <button id="loginBtn">Войти</button>
+    <form id="authForm">
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Пароль" required>
+        <button type="submit">Войти</button>
+    </form>
 
     <p id="message"></p>
 
-    <p>
-        Нет аккаунта?
-        <a href="reg.html">Зарегистрироваться</a>
-    </p>
+    <p>Нет аккаунта? <a href="reg.html">Зарегистрироваться</a></p>
 </main>
 
 <footer>

@@ -1,0 +1,8 @@
+node_modules/
+npm-debug.log*
+.DS_Store
+.env
+firebase.js
+firebase-config.js
+firebase-credentials.json
+hash.js
